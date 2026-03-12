@@ -1,0 +1,31 @@
+# Claude Code session data
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Numba cache
+*.nbc
+*.nbi
+
+# Generated experiment outputs (reproducible via scripts)
+results/
+
+# Reference materials (external downloads)
+reference/
+
+# Test/demo screenshots (not part of codebase)
+*.png
+
+# OS
+.DS_Store
+Thumbs.db
+nul
+
+# IDE
+.vscode/
+.idea/
+*.swp
